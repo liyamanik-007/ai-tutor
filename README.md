@@ -59,4 +59,5 @@ All three sizes tied (6/7), so this test does not show a best size. Kept 140 as 
 
 Watch the demo video of the RAG-Based AI Tutor With Images:
 
-[▶ Watch Demo Video on Google Drive]((https://drive.google.com/file/d/12x4DjI06vJDgkI54NS2vx_RdzOg0R36p/view?usp=drive_link))
+[▶ Watch Demo Video on Google Drive]
+https://drive.google.com/file/d/12x4DjI06vJDgkI54NS2vx_RdzOg0R36p/view?usp=drive_link
